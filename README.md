@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="assets/cyber-profile.svg?v=4" alt="Kemal Emirhan Akkurt - Cyber Terminal Profile" width="100%" />
+  <img src="assets/cyber-terminal.svg" alt="Kemal Emirhan Akkurt - Cyber Terminal Profile" width="100%" />
 </p>

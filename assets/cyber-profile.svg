@@ -357,21 +357,19 @@
       <path d="M56 17 C34.5 17 17 34.5 17 56 C17 73.2 28.1 87.8 43.5 92.9 C45.5 93.3 46.2 92.1 46.2 91 C46.2 90 46.2 86.8 46.2 83.3 C35.5 85.6 33.2 78.6 33.2 78.6 C31.4 74.1 28.9 72.9 28.9 72.9 C25.4 70.6 29.2 70.6 29.2 70.6 C33.1 70.9 35.1 74.6 35.1 74.6 C38.5 80.5 44.2 78.8 46.4 77.8 C46.8 75.3 47.8 73.6 48.9 72.6 C40.3 71.6 31.3 68.3 31.3 53.4 C31.3 49.1 32.8 45.6 35.3 42.9 C34.9 41.9 33.5 37.9 35.7 32.5 C35.7 32.5 39 31.4 46.4 36.5 C49.5 35.6 52.8 35.2 56.2 35.2 C59.5 35.2 62.8 35.6 65.9 36.5 C73.3 31.4 76.6 32.5 76.6 32.5 C78.8 37.9 77.4 41.9 77 42.9 C79.5 45.6 81 49.1 81 53.4 C81 68.3 72 71.6 63.4 72.6 C64.8 73.8 66 76.1 66 79.7 C66 84.9 66 89.1 66 91 C66 92.1 66.8 93.3 68.8 92.9 C84.2 87.8 95.3 73.2 95.3 56 C95.3 34.5 77.8 17 56 17 Z" stroke-dasharray="6 4"/>
     </g>
 
-    <!-- Minimalist Stick-Cat Paw ("çöp kedi patisi") — 10s cycle -->
-    <g transform="translate(82, 72)">
-      <g stroke="#4ade80" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0">
+    <!-- Tiny Minimalist Stick-Cat Paw ("çöp kedi patisi") — 10s cycle -->
+    <g transform="translate(80, 74)">
+      <g stroke="#4ade80" stroke-width="1.35" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0">
         <animate attributeName="opacity" values="0;0;1;1;1;0;0" keyTimes="0;0.08;0.12;0.20;0.26;0.31;1" dur="10s" repeatCount="indefinite"/>
-        <animateTransform attributeName="transform" type="translate" additive="sum" values="-6 6;-6 6;6 -4;7 -5;6 -4;-6 6;-6 6" keyTimes="0;0.08;0.13;0.19;0.25;0.31;1" dur="10s" repeatCount="indefinite"/>
-        <animateTransform attributeName="transform" type="rotate" additive="sum" values="14 0 0;14 0 0;-12 0 0;8 0 0;-12 0 0;14 0 0;14 0 0" keyTimes="0;0.08;0.13;0.19;0.25;0.31;1" dur="10s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" additive="sum" values="-4 4;-4 4;3 -2;4 -3;3 -2;-4 4;-4 4" keyTimes="0;0.08;0.13;0.19;0.25;0.31;1" dur="10s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="rotate" additive="sum" values="12 0 0;12 0 0;-10 0 0;8 0 0;-10 0 0;12 0 0;12 0 0" keyTimes="0;0.08;0.13;0.19;0.25;0.31;1" dur="10s" repeatCount="indefinite"/>
 
-        <!-- Thin Stick Arm -->
-        <path d="M0 0 Q10 -4 18 -11"/>
-        <!-- Tiny Paw Cup -->
-        <path d="M16 -13 C19 -15 23 -12 21 -9 C19 -7 16 -8 15 -10"/>
-        <!-- 3 Tiny Stick Toes -->
-        <line x1="17" y1="-13" x2="18" y2="-16.5" stroke="#38bdf8" stroke-width="1.4"/>
-        <line x1="20.5" y1="-13" x2="23" y2="-15.5" stroke="#38bdf8" stroke-width="1.4"/>
-        <line x1="22" y1="-10" x2="25" y2="-11" stroke="#38bdf8" stroke-width="1.4"/>
+        <!-- Tiny Thin Stick Arm (~10px) -->
+        <path d="M0 0 Q5 -2 9 -6"/>
+        <!-- Tiny Stick Paw Fork (3 mini toes) -->
+        <line x1="9" y1="-6" x2="10" y2="-9.5" stroke="#4ade80" stroke-width="1.2"/>
+        <line x1="9" y1="-6" x2="12.5" y2="-8.2" stroke="#38bdf8" stroke-width="1.2"/>
+        <line x1="9" y1="-6" x2="12.5" y2="-5.2" stroke="#4ade80" stroke-width="1.2"/>
       </g>
     </g>
   </g>
