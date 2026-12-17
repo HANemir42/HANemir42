@@ -1,0 +1,404 @@
+<svg width="860" height="836" viewBox="0 0 860 836" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Subtle Cyber Dot Grid Pattern for Window Background -->
+    <pattern id="cyberGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#334155" fill-opacity="0.35"/>
+    </pattern>
+
+    <!-- Outer Window Ambient Glows -->
+    <radialGradient id="winGlowTopLeft" cx="12%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#080c14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="winGlowTopRight" cx="88%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#080c14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="winGlowBottomRight" cx="76%" cy="84%" r="36%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#080c14" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Hero Neon Border & Title Gradients -->
+    <linearGradient id="neonBorder" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="48%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+
+    <radialGradient id="heroGlowLeft" cx="15%" cy="55%" r="45%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0a0e14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="heroGlowRight" cx="85%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0a0e14" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Unclipped Glow Filters -->
+    <filter id="glowBorder" x="0" y="36" width="860" height="270" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="textGlow" x="100" y="130" width="660" height="80" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="nodeGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="greenGlow" x="410" y="555" width="445" height="270" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Clips -->
+    <clipPath id="outerWindowClip">
+      <rect x="2" y="2" width="856" height="832" rx="16"/>
+    </clipPath>
+
+    <clipPath id="heroClip">
+      <rect x="26" y="60" width="808" height="224" rx="14"/>
+    </clipPath>
+
+    <clipPath id="typeClip">
+      <rect x="44" y="328" width="0" height="40">
+        <animate attributeName="width" values="0;492;492;0" keyTimes="0;0.58;0.90;1" dur="5.2s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Fira Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+    }
+    .heading {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      fill: #e2e8f0;
+    }
+    .title {
+      font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Fira Code', 'Segoe UI', Menlo, Consolas, monospace;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+    .label {
+      font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, monospace;
+      font-size: 12px;
+      fill: #cbd5e1;
+      text-anchor: middle;
+    }
+    .cursor {
+      animation: blink 1s steps(1, end) infinite;
+    }
+    .pulse {
+      animation: pulseGlow 3.2s ease-in-out infinite;
+    }
+    .dashSpin {
+      animation: dashMove 18s linear infinite;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+    @keyframes dashMove {
+      to { stroke-dashoffset: -100; }
+    }
+  </style>
+
+  <!-- ==================== UNIFIED DARK CYBER WINDOW ==================== -->
+  <g clip-path="url(#outerWindowClip)">
+    <!-- Deep Dark Base + Subtle Cyber Grid + Ambient Glows -->
+    <rect x="2" y="2" width="856" height="832" rx="16" fill="#080c14"/>
+    <rect x="2" y="2" width="856" height="832" fill="url(#cyberGrid)"/>
+    <rect x="2" y="2" width="856" height="832" fill="url(#winGlowTopLeft)"/>
+    <rect x="2" y="2" width="856" height="832" fill="url(#winGlowTopRight)"/>
+    <rect x="2" y="2" width="856" height="832" fill="url(#winGlowBottomRight)"/>
+
+    <!-- Outer Window Top Bar -->
+    <rect x="2" y="2" width="856" height="36" fill="#101622"/>
+    <line x1="2" y1="38" x2="858" y2="38" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="24" cy="20" r="5.5" fill="#ff5f56"/>
+    <circle cx="42" cy="20" r="5.5" fill="#ffbd2e"/>
+    <circle cx="60" cy="20" r="5.5" fill="#27c93f"/>
+    <text x="430" y="24" text-anchor="middle" class="mono" font-size="12.5" fill="#64748b">hanemir42@github: ~/README.md</text>
+  </g>
+
+  <!-- Outer Window Crisp Border -->
+  <rect x="2" y="2" width="856" height="832" rx="16" fill="none" stroke="#253042" stroke-width="1.6"/>
+
+  <!-- ==================== SECTION 1: HERO TERMINAL ==================== -->
+  <rect x="26" y="60" width="808" height="224" rx="14" fill="#0a0e14" stroke="url(#neonBorder)" stroke-width="2.2" filter="url(#glowBorder)"/>
+
+  <g clip-path="url(#heroClip)">
+    <rect x="26" y="60" width="808" height="224" fill="url(#heroGlowLeft)"/>
+    <rect x="26" y="60" width="808" height="224" fill="url(#heroGlowRight)"/>
+
+    <!-- Inner Hero Bar -->
+    <rect x="26" y="60" width="808" height="30" fill="#111621" fill-opacity="0.9"/>
+    <line x1="26" y1="90" x2="834" y2="90" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="48" cy="75" r="5" fill="#ff5f56"/>
+    <circle cx="65" cy="75" r="5" fill="#ffbd2e"/>
+    <circle cx="82" cy="75" r="5" fill="#27c93f"/>
+
+    <!-- Left Circuit Board Traces -->
+    <g stroke="#4ade80" stroke-width="1.5" stroke-opacity="0.55" fill="none" class="pulse">
+      <path d="M 26 184 H 78 L 96 166 H 144"/>
+      <path d="M 26 206 H 102 L 118 222 H 168"/>
+      <path d="M 58 184 L 72 198 H 126"/>
+      <path d="M 26 228 H 80 L 92 240 H 134"/>
+      <path d="M 86 154 V 166"/>
+      <path d="M 112 198 V 214"/>
+    </g>
+    <g filter="url(#nodeGlow)">
+      <circle cx="144" cy="166" r="3" fill="#4ade80"/>
+      <circle cx="126" cy="198" r="2.8" fill="#38bdf8"/>
+      <circle cx="168" cy="222" r="3" fill="#4ade80"/>
+      <circle cx="134" cy="240" r="2.5" fill="#22c55e"/>
+      <circle cx="86" cy="154" r="2.5" fill="#4ade80"/>
+    </g>
+    <g fill="#4ade80" fill-opacity="0.65">
+      <rect x="36" y="192" width="4" height="8" rx="1"/>
+      <rect x="44" y="192" width="4" height="8" rx="1"/>
+      <rect x="52" y="192" width="4" height="8" rx="1"/>
+      <rect x="60" y="192" width="4" height="8" rx="1"/>
+    </g>
+
+    <!-- Right Circuit Board Traces -->
+    <g stroke="#c084fc" stroke-width="1.5" stroke-opacity="0.55" fill="none" class="pulse">
+      <path d="M 834 138 H 758 L 740 156 H 696"/>
+      <path d="M 834 168 H 780 L 764 184 H 716"/>
+      <path d="M 834 208 H 752 L 734 226 H 686"/>
+      <path d="M 834 240 H 772 L 756 256 H 712"/>
+      <path d="M 782 138 V 114 H 810"/>
+      <path d="M 766 184 V 204"/>
+    </g>
+    <g filter="url(#nodeGlow)">
+      <circle cx="696" cy="156" r="3" fill="#c084fc"/>
+      <circle cx="716" cy="184" r="3" fill="#38bdf8"/>
+      <circle cx="686" cy="226" r="2.8" fill="#4ade80"/>
+      <circle cx="712" cy="256" r="2.5" fill="#c084fc"/>
+      <circle cx="810" cy="114" r="2.5" fill="#38bdf8"/>
+    </g>
+    <g fill="#c084fc" fill-opacity="0.65">
+      <rect x="794" y="174" width="4" height="8" rx="1"/>
+      <rect x="802" y="174" width="4" height="8" rx="1"/>
+      <rect x="810" y="174" width="4" height="8" rx="1"/>
+      <rect x="818" y="174" width="4" height="8" rx="1"/>
+    </g>
+
+    <!-- Prompt Line 1 -->
+    <text x="48" y="126" class="mono" font-size="16" fill="#6ee7b7">hanemir42@dev:<tspan fill="#38bdf8">~</tspan><tspan fill="#94a3b8">$</tspan> <tspan fill="#e2e8f0">cat intro.txt</tspan></text>
+
+    <!-- Main Hero Name -->
+    <text x="430" y="186" text-anchor="middle" class="title" font-size="38" fill="url(#titleGrad)" filter="url(#textGlow)">KEMAL EMIRHAN AKKURT</text>
+
+    <!-- Subtitle -->
+    <text x="430" y="220" text-anchor="middle" class="mono" font-size="18" fill="#cbd5e1" letter-spacing="3">// YBS STUDENT &amp; DEV</text>
+
+    <!-- Prompt Line 2 + Blinking Block Cursor -->
+    <text x="48" y="262" class="mono" font-size="16" textLength="156" lengthAdjust="spacing" fill="#6ee7b7">hanemir42@dev:<tspan fill="#38bdf8">~</tspan><tspan fill="#94a3b8">$</tspan></text>
+    <rect x="212" y="246" width="10" height="20" rx="1.5" fill="#e2e8f0" class="cursor"/>
+  </g>
+
+  <!-- ==================== SECTION 2: TYPING TERMINAL ==================== -->
+  <text x="28" y="314" class="heading">Typing Terminal</text>
+
+  <rect x="26" y="326" width="808" height="52" rx="10" fill="#0d131d" stroke="#283244" stroke-width="1.4"/>
+  <g clip-path="url(#typeClip)">
+    <text x="44" y="358" class="mono" font-size="16" textLength="480" lengthAdjust="spacing" fill="#cbd5e1">
+      <tspan fill="#94a3b8">Currently learning: </tspan><tspan fill="#4ade80">AI</tspan><tspan fill="#cbd5e1">, </tspan><tspan fill="#38bdf8">Web Dev</tspan><tspan fill="#cbd5e1"> &amp; </tspan><tspan fill="#c084fc">Cyber Security</tspan>
+    </text>
+  </g>
+  <rect x="46" y="343" width="9" height="19" rx="1.5" fill="#4ade80" class="cursor">
+    <animate attributeName="x" values="46;532;532;46" keyTimes="0;0.58;0.90;1" dur="5.2s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- ==================== SECTION 3: YAML BLOCK ==================== -->
+  <text x="28" y="410" class="heading">yaml</text>
+
+  <rect x="26" y="422" width="808" height="104" rx="10" fill="#0d131d" stroke="#283244" stroke-width="1.4"/>
+  <g class="mono" font-size="15.5">
+    <text x="46" y="452"><tspan fill="#7ee787">name</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#e2e8f0">Kemal Emirhan AKKURT</tspan></text>
+    <text x="46" y="479"><tspan fill="#7ee787">major</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#a5d6ff">MIS (YBS)</tspan></text>
+    <text x="46" y="506"><tspan fill="#7ee787">focus</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#c084fc">Web &amp; AI &amp; Security</tspan></text>
+  </g>
+
+  <!-- ==================== SECTION 4: TECH STACK & STATS CARD ==================== -->
+  <!-- Left: Tech Stack -->
+  <text x="28" y="560" class="heading">Tech Stack</text>
+
+  <!-- Row 1: Python, JS, Node, SQL -->
+  <g transform="translate(26, 574)">
+    <rect width="90" height="96" rx="10" fill="#111824" stroke="#283344" stroke-width="1.4"/>
+    <g transform="translate(25, 14)">
+      <path d="M19.8 2C11.5 2 12 5.6 12 5.6V9.3H20V10.5H8.8C8.8 10.5 3.5 9.9 3.5 18.2C3.5 26.5 8.1 26.2 8.1 26.2H11V22.3C11 22.3 10.8 17.7 15.5 17.7H23.2C23.2 17.7 27.6 17.8 27.6 13.4V6.3C27.6 6.3 28.3 2 19.8 2ZM15.5 4.5C16.3 4.5 17 5.2 17 6C17 6.8 16.3 7.5 15.5 7.5C14.7 7.5 14 6.8 14 6C14 5.2 14.7 4.5 15.5 4.5Z" fill="#3776AB"/>
+      <path d="M20.2 38C28.5 38 28 34.4 28 34.4V30.7H20V29.5H31.2C31.2 29.5 36.5 30.1 36.5 21.8C36.5 13.5 31.9 13.8 31.9 13.8H29V17.7C29 17.7 29.2 22.3 24.5 22.3H16.8C16.8 22.3 12.4 22.2 12.4 26.6V33.7C12.4 33.7 11.7 38 20.2 38ZM24.5 35.5C23.7 35.5 23 34.8 23 34C23 33.2 23.7 32.5 24.5 32.5C25.3 32.5 26 33.2 26 34C26 34.8 25.3 35.5 24.5 35.5Z" fill="#FFD43B"/>
+    </g>
+    <text x="45" y="79" class="label">Python</text>
+  </g>
+
+  <g transform="translate(126, 574)">
+    <rect width="90" height="96" rx="10" fill="#111824" stroke="#283344" stroke-width="1.4"/>
+    <rect x="27" y="16" width="36" height="36" rx="4" fill="#F7DF1E"/>
+    <text x="56" y="46" font-family="'Segoe UI', Arial, sans-serif" font-weight="800" font-size="18" fill="#0d1117" text-anchor="end">JS</text>
+    <text x="45" y="79" class="label">JS</text>
+  </g>
+
+  <g transform="translate(226, 574)">
+    <rect width="90" height="96" rx="10" fill="#111824" stroke="#283344" stroke-width="1.4"/>
+    <polygon points="45,14 62,24 62,44 45,54 28,44 28,24" fill="#539E43"/>
+    <polygon points="45,19 57,26 57,42 45,49 33,42 33,26" fill="#68B857" fill-opacity="0.35"/>
+    <text x="45" y="39" font-family="'Segoe UI', Arial, sans-serif" font-weight="800" font-size="11" fill="#0a0e14" text-anchor="middle">JS</text>
+    <text x="45" y="79" class="label">Node</text>
+  </g>
+
+  <g transform="translate(326, 574)">
+    <rect width="90" height="96" rx="10" fill="#111824" stroke="#283344" stroke-width="1.4"/>
+    <g transform="translate(27, 15)">
+      <ellipse cx="18" cy="7" rx="15" ry="6" fill="#38bdf8"/>
+      <path d="M3 12C3 15.3 9.7 18 18 18C26.3 18 33 15.3 33 12V19C33 22.3 26.3 25 18 25C9.7 25 3 22.3 3 19V12Z" fill="#0ea5e9"/>
+      <path d="M3 22C3 25.3 9.7 28 18 28C26.3 28 33 25.3 33 22V29C33 32.3 26.3 35 18 35C9.7 35 3 32.3 3 29V22Z" fill="#0284c7"/>
+    </g>
+    <text x="45" y="79" class="label">SQL</text>
+  </g>
+
+  <!-- Row 2: Linux, Git, CyberSec -->
+  <g transform="translate(26, 682)">
+    <rect width="90" height="96" rx="10" fill="#111824" stroke="#283344" stroke-width="1.4"/>
+    <g transform="translate(27, 13)">
+      <ellipse cx="18" cy="21" rx="12" ry="15" fill="#1e293b" stroke="#94a3b8" stroke-width="1.4"/>
+      <ellipse cx="18" cy="24" rx="7.5" ry="10.5" fill="#f8fafc"/>
+      <circle cx="14.5" cy="12" r="2.2" fill="#f8fafc"/>
+      <circle cx="21.5" cy="12" r="2.2" fill="#f8fafc"/>
+      <circle cx="15" cy="12" r="1" fill="#0f172a"/>
+      <circle cx="21" cy="12" r="1" fill="#0f172a"/>
+      <path d="M14.5 16 Q18 19.5 21.5 16 Q18 14.5 14.5 16 Z" fill="#f59e0b"/>
+      <ellipse cx="11.5" cy="35" rx="4.5" ry="2.4" fill="#f59e0b"/>
+      <ellipse cx="24.5" cy="35" rx="4.5" ry="2.4" fill="#f59e0b"/>
+    </g>
+    <text x="45" y="79" class="label">Linux</text>
+  </g>
+
+  <g transform="translate(126, 682)">
+    <rect width="90" height="96" rx="10" fill="#111824" stroke="#283344" stroke-width="1.4"/>
+    <g transform="translate(45, 34)">
+      <rect x="-15" y="-15" width="30" height="30" rx="5" transform="rotate(45)" fill="#F05032"/>
+      <line x1="-2" y1="-11" x2="-2" y2="9" stroke="#ffffff" stroke-width="2.4"/>
+      <line x1="-2" y1="-5" x2="7" y2="4" stroke="#ffffff" stroke-width="2.4"/>
+      <circle cx="-2" cy="-5" r="3.2" fill="#ffffff"/>
+      <circle cx="-2" cy="9" r="3.2" fill="#ffffff"/>
+      <circle cx="7" cy="4" r="3.2" fill="#ffffff"/>
+    </g>
+    <text x="45" y="79" class="label">Git</text>
+  </g>
+
+  <g transform="translate(226, 682)">
+    <rect width="90" height="96" rx="10" fill="#111824" stroke="#283344" stroke-width="1.4"/>
+    <g transform="translate(27, 14)">
+      <path d="M18 2 L32 8 V19 C32 28 26 35 18 38 C10 35 4 28 4 19 V8 L18 2 Z" fill="#1e1b4b" stroke="url(#shieldGrad)" stroke-width="2.4"/>
+      <path d="M18 7 V33 C23 30.5 27 25.5 27 19 V10.8 L18 7 Z" fill="#a855f7" fill-opacity="0.28"/>
+      <rect x="14" y="18" width="8" height="7" rx="1.5" fill="#38bdf8"/>
+      <path d="M15.5 18 V15.5 C15.5 14 16.6 13 18 13 C19.4 13 20.5 14 20.5 15.5 V18" stroke="#38bdf8" stroke-width="1.8" fill="none"/>
+    </g>
+    <text x="45" y="79" class="label">CyberSec</text>
+  </g>
+
+  <!-- Right: Stats Card -->
+  <text x="442" y="560" class="heading">Stats Card</text>
+
+  <rect x="442" y="574" width="392" height="204" rx="12" fill="#090d12" stroke="#4ade80" stroke-width="1.8" filter="url(#greenGlow)"/>
+  <text x="462" y="604" class="mono" font-size="16" font-weight="700" fill="#4ade80" filter="url(#softGlow)">GitHub Stats</text>
+
+  <!-- Dashed Octocat Outline + Minimalist Stick-Cat Paw (Every 10s via SMIL) -->
+  <g transform="translate(464, 622)" filter="url(#softGlow)">
+    <g stroke="#4ade80" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="56" cy="56" r="50" stroke-dasharray="10 7" stroke-opacity="0.8" class="dashSpin"/>
+      <path d="M56 17 C34.5 17 17 34.5 17 56 C17 73.2 28.1 87.8 43.5 92.9 C45.5 93.3 46.2 92.1 46.2 91 C46.2 90 46.2 86.8 46.2 83.3 C35.5 85.6 33.2 78.6 33.2 78.6 C31.4 74.1 28.9 72.9 28.9 72.9 C25.4 70.6 29.2 70.6 29.2 70.6 C33.1 70.9 35.1 74.6 35.1 74.6 C38.5 80.5 44.2 78.8 46.4 77.8 C46.8 75.3 47.8 73.6 48.9 72.6 C40.3 71.6 31.3 68.3 31.3 53.4 C31.3 49.1 32.8 45.6 35.3 42.9 C34.9 41.9 33.5 37.9 35.7 32.5 C35.7 32.5 39 31.4 46.4 36.5 C49.5 35.6 52.8 35.2 56.2 35.2 C59.5 35.2 62.8 35.6 65.9 36.5 C73.3 31.4 76.6 32.5 76.6 32.5 C78.8 37.9 77.4 41.9 77 42.9 C79.5 45.6 81 49.1 81 53.4 C81 68.3 72 71.6 63.4 72.6 C64.8 73.8 66 76.1 66 79.7 C66 84.9 66 89.1 66 91 C66 92.1 66.8 93.3 68.8 92.9 C84.2 87.8 95.3 73.2 95.3 56 C95.3 34.5 77.8 17 56 17 Z" stroke-dasharray="6 4"/>
+    </g>
+
+    <!-- Crisp Visible Minimalist Stick-Cat Paw ("çöp kedi patisi") — 10s cycle -->
+    <g transform="translate(80, 74)">
+      <g stroke="#4ade80" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;1;0;0" keyTimes="0;0.08;0.12;0.22;0.28;0.33;1" dur="10s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" additive="sum" values="-4 4;-4 4;5 -3;6 -4;5 -3;-4 4;-4 4" keyTimes="0;0.08;0.13;0.20;0.26;0.33;1" dur="10s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="rotate" additive="sum" values="14 0 0;14 0 0;-12 0 0;10 0 0;-12 0 0;14 0 0;14 0 0" keyTimes="0;0.08;0.13;0.20;0.26;0.33;1" dur="10s" repeatCount="indefinite"/>
+
+        <!-- Crisp Stick Arm (~14px) -->
+        <path d="M0 0 Q7 -3 13 -8.5"/>
+        <!-- Glowing Mini Paw Pad Center -->
+        <circle cx="13.5" cy="-9" r="2.3" fill="#4ade80" stroke="none"/>
+        <!-- 3 Visible Stick-Cat Toes -->
+        <line x1="13" y1="-9" x2="14.2" y2="-14.2" stroke="#38bdf8" stroke-width="2"/>
+        <line x1="13.5" y1="-9" x2="18.2" y2="-12.2" stroke="#4ade80" stroke-width="2"/>
+        <line x1="13.8" y1="-8.5" x2="18.5" y2="-7.5" stroke="#38bdf8" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Right Side Stats Breakdown -->
+  <g transform="translate(612, 640)" class="mono" font-size="14">
+    <text x="0" y="0" fill="#cbd5e1">Python:</text>
+    <text x="196" y="0" fill="#38bdf8" text-anchor="end">45%</text>
+    <rect x="0" y="7" width="196" height="4" rx="2" fill="#1e293b"/>
+    <rect x="0" y="7" width="88" height="4" rx="2" fill="#38bdf8"/>
+
+    <text x="0" y="32" fill="#cbd5e1">JS / Node:</text>
+    <text x="196" y="32" fill="#4ade80" text-anchor="end">30%</text>
+    <rect x="0" y="39" width="196" height="4" rx="2" fill="#1e293b"/>
+    <rect x="0" y="39" width="59" height="4" rx="2" fill="#4ade80"/>
+
+    <text x="0" y="64" fill="#cbd5e1">SQL:</text>
+    <text x="196" y="64" fill="#facc15" text-anchor="end">15%</text>
+    <rect x="0" y="71" width="196" height="4" rx="2" fill="#1e293b"/>
+    <rect x="0" y="71" width="30" height="4" rx="2" fill="#facc15"/>
+
+    <text x="0" y="96" fill="#cbd5e1">Bash / Sec:</text>
+    <text x="196" y="96" fill="#c084fc" text-anchor="end">10%</text>
+    <rect x="0" y="103" width="196" height="4" rx="2" fill="#1e293b"/>
+    <rect x="0" y="103" width="20" height="4" rx="2" fill="#c084fc"/>
+  </g>
+
+  <!-- Bottom Subtle Status Footer -->
+  <text x="430" y="814" text-anchor="middle" class="mono" font-size="11.5" fill="#475569">status: online  •  location: Hatay / TR  •  github.com/HANemir42</text>
+</svg>
