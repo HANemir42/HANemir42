@@ -11,7 +11,7 @@
 ### yaml
 
 ```yaml
-name: Kemal Emirhan
+name: Kemal Emirhan AKKURT
 major: MIS (YBS)
 focus: Web & AI & Security
 ```
