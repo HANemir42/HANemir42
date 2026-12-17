@@ -357,21 +357,30 @@
       <path d="M56 17 C34.5 17 17 34.5 17 56 C17 73.2 28.1 87.8 43.5 92.9 C45.5 93.3 46.2 92.1 46.2 91 C46.2 90 46.2 86.8 46.2 83.3 C35.5 85.6 33.2 78.6 33.2 78.6 C31.4 74.1 28.9 72.9 28.9 72.9 C25.4 70.6 29.2 70.6 29.2 70.6 C33.1 70.9 35.1 74.6 35.1 74.6 C38.5 80.5 44.2 78.8 46.4 77.8 C46.8 75.3 47.8 73.6 48.9 72.6 C40.3 71.6 31.3 68.3 31.3 53.4 C31.3 49.1 32.8 45.6 35.3 42.9 C34.9 41.9 33.5 37.9 35.7 32.5 C35.7 32.5 39 31.4 46.4 36.5 C49.5 35.6 52.8 35.2 56.2 35.2 C59.5 35.2 62.8 35.6 65.9 36.5 C73.3 31.4 76.6 32.5 76.6 32.5 C78.8 37.9 77.4 41.9 77 42.9 C79.5 45.6 81 49.1 81 53.4 C81 68.3 72 71.6 63.4 72.6 C64.8 73.8 66 76.1 66 79.7 C66 84.9 66 89.1 66 91 C66 92.1 66.8 93.3 68.8 92.9 C84.2 87.8 95.3 73.2 95.3 56 C95.3 34.5 77.8 17 56 17 Z" stroke-dasharray="6 4"/>
     </g>
 
-    <!-- Crisp Visible Minimalist Stick-Cat Paw ("çöp kedi patisi") — 10s cycle -->
+    <!-- Black Stick-Cat Paw ("siyah çöp kedi patisi") with subtle neon rim — 10s cycle -->
     <g transform="translate(80, 74)">
-      <g stroke="#4ade80" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0">
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0">
         <animate attributeName="opacity" values="0;0;1;1;1;0;0" keyTimes="0;0.08;0.12;0.22;0.28;0.33;1" dur="10s" repeatCount="indefinite"/>
         <animateTransform attributeName="transform" type="translate" additive="sum" values="-4 4;-4 4;5 -3;6 -4;5 -3;-4 4;-4 4" keyTimes="0;0.08;0.13;0.20;0.26;0.33;1" dur="10s" repeatCount="indefinite"/>
         <animateTransform attributeName="transform" type="rotate" additive="sum" values="14 0 0;14 0 0;-12 0 0;10 0 0;-12 0 0;14 0 0;14 0 0" keyTimes="0;0.08;0.13;0.20;0.26;0.33;1" dur="10s" repeatCount="indefinite"/>
 
-        <!-- Crisp Stick Arm (~14px) -->
-        <path d="M0 0 Q7 -3 13 -8.5"/>
-        <!-- Glowing Mini Paw Pad Center -->
-        <circle cx="13.5" cy="-9" r="2.3" fill="#4ade80" stroke="none"/>
-        <!-- 3 Visible Stick-Cat Toes -->
-        <line x1="13" y1="-9" x2="14.2" y2="-14.2" stroke="#38bdf8" stroke-width="2"/>
-        <line x1="13.5" y1="-9" x2="18.2" y2="-12.2" stroke="#4ade80" stroke-width="2"/>
-        <line x1="13.8" y1="-8.5" x2="18.5" y2="-7.5" stroke="#38bdf8" stroke-width="2"/>
+        <!-- Subtle Neon Outer Rim (keeps black paw visible on dark card) -->
+        <g stroke="#4ade80" stroke-opacity="0.7">
+          <path d="M0 0 Q7 -3 13 -8.5" stroke-width="4.4"/>
+          <circle cx="13.5" cy="-9" r="3.4" fill="#4ade80" fill-opacity="0.7" stroke="none"/>
+          <line x1="13" y1="-9" x2="14.2" y2="-14.4" stroke-width="3.4"/>
+          <line x1="13.5" y1="-9" x2="18.4" y2="-12.3" stroke-width="3.4"/>
+          <line x1="13.8" y1="-8.5" x2="18.7" y2="-7.4" stroke-width="3.4"/>
+        </g>
+
+        <!-- Solid Black Stick Arm & Paw -->
+        <g stroke="#000000">
+          <path d="M0 0 Q7 -3 13 -8.5" stroke-width="2.8"/>
+          <circle cx="13.5" cy="-9" r="2.5" fill="#000000" stroke="none"/>
+          <line x1="13" y1="-9" x2="14.2" y2="-14.4" stroke-width="2.1"/>
+          <line x1="13.5" y1="-9" x2="18.4" y2="-12.3" stroke-width="2.1"/>
+          <line x1="13.8" y1="-8.5" x2="18.7" y2="-7.4" stroke-width="2.1"/>
+        </g>
       </g>
     </g>
   </g>
