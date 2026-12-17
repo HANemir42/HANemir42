@@ -1,16 +1,21 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/cyber-header.svg" alt="Kemal Emirhan Akkurt - Cyber Terminal" width="100%" />
+</p>
 
-<!--
-**HANemir42/HANemir42** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Typing Terminal
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="assets/typing-terminal.svg" alt="Currently learning: AI, Web Dev & Cyber Security" width="100%" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### yaml
+
+```yaml
+name: Kemal Emirhan
+major: MIS (YBS)
+focus: Web & AI & Security
+```
+
+<p align="center">
+  <img src="assets/tech-stack.svg" alt="Tech Stack" width="48.5%" />&nbsp;<img src="assets/github-stats.svg" alt="GitHub Stats" width="48.5%" />
+</p>

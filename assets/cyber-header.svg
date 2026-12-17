@@ -1,0 +1,159 @@
+<svg width="860" height="268" viewBox="0 0 860 268" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Outer Neon Border Gradient -->
+    <linearGradient id="neonBorder" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+
+    <!-- Title Text Gradient -->
+    <linearGradient id="titleGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="48%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+
+    <!-- Ambient Radial Glows -->
+    <radialGradient id="bgGlowLeft" cx="15%" cy="55%" r="45%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0b0f14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRight" cx="85%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0b0f14" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Unclipped Glow Filters -->
+    <filter id="glowBorder" x="0" y="0" width="860" height="268" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="textGlow" x="80" y="90" width="700" height="80" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="nodeGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="windowClip">
+      <rect x="20" y="20" width="820" height="228" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Fira Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+    }
+    .title {
+      font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Fira Code', 'Segoe UI', Menlo, Consolas, monospace;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+    .cursor {
+      animation: blink 1s steps(1, end) infinite;
+    }
+    .pulse {
+      animation: pulseGlow 3.2s ease-in-out infinite;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <!-- Outer Dark Card (Safe for both GitHub Light & Dark Modes) -->
+  <rect width="860" height="268" rx="18" fill="#070a0f"/>
+
+  <!-- Glowing Terminal Frame -->
+  <rect x="20" y="20" width="820" height="228" rx="14" fill="#0a0e14" stroke="url(#neonBorder)" stroke-width="2.2" filter="url(#glowBorder)"/>
+
+  <!-- Inner Content Clipped to Window -->
+  <g clip-path="url(#windowClip)">
+    <rect x="20" y="20" width="820" height="228" fill="url(#bgGlowLeft)"/>
+    <rect x="20" y="20" width="820" height="228" fill="url(#bgGlowRight)"/>
+
+    <!-- Top Window Bar -->
+    <rect x="20" y="20" width="820" height="32" fill="#111621" fill-opacity="0.9"/>
+    <line x1="20" y1="52" x2="840" y2="52" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="42" cy="36" r="5.5" fill="#ff5f56"/>
+    <circle cx="60" cy="36" r="5.5" fill="#ffbd2e"/>
+    <circle cx="78" cy="36" r="5.5" fill="#27c93f"/>
+
+    <!-- Left Circuit Board Traces -->
+    <g stroke="#4ade80" stroke-width="1.5" stroke-opacity="0.55" fill="none" class="pulse">
+      <path d="M 20 146 H 72 L 90 128 H 138"/>
+      <path d="M 20 168 H 96 L 112 184 H 162"/>
+      <path d="M 52 146 L 66 160 H 120"/>
+      <path d="M 20 190 H 74 L 86 202 H 128"/>
+      <path d="M 80 116 V 128"/>
+      <path d="M 106 160 V 176"/>
+    </g>
+    <g filter="url(#nodeGlow)">
+      <circle cx="138" cy="128" r="3" fill="#4ade80"/>
+      <circle cx="120" cy="160" r="2.8" fill="#38bdf8"/>
+      <circle cx="162" cy="184" r="3" fill="#4ade80"/>
+      <circle cx="128" cy="202" r="2.5" fill="#22c55e"/>
+      <circle cx="80" cy="116" r="2.5" fill="#4ade80"/>
+    </g>
+    <g fill="#4ade80" fill-opacity="0.65">
+      <rect x="30" y="154" width="4" height="8" rx="1"/>
+      <rect x="38" y="154" width="4" height="8" rx="1"/>
+      <rect x="46" y="154" width="4" height="8" rx="1"/>
+      <rect x="54" y="154" width="4" height="8" rx="1"/>
+    </g>
+
+    <!-- Right Circuit Board Traces -->
+    <g stroke="#c084fc" stroke-width="1.5" stroke-opacity="0.55" fill="none" class="pulse">
+      <path d="M 840 100 H 764 L 746 118 H 702"/>
+      <path d="M 840 130 H 786 L 770 146 H 722"/>
+      <path d="M 840 170 H 758 L 740 188 H 692"/>
+      <path d="M 840 202 H 778 L 762 218 H 718"/>
+      <path d="M 788 100 V 76 H 816"/>
+      <path d="M 772 146 V 166"/>
+    </g>
+    <g filter="url(#nodeGlow)">
+      <circle cx="702" cy="118" r="3" fill="#c084fc"/>
+      <circle cx="722" cy="146" r="3" fill="#38bdf8"/>
+      <circle cx="692" cy="188" r="2.8" fill="#4ade80"/>
+      <circle cx="718" cy="218" r="2.5" fill="#c084fc"/>
+      <circle cx="816" cy="76" r="2.5" fill="#38bdf8"/>
+    </g>
+    <g fill="#c084fc" fill-opacity="0.65">
+      <rect x="800" y="136" width="4" height="8" rx="1"/>
+      <rect x="808" y="136" width="4" height="8" rx="1"/>
+      <rect x="816" y="136" width="4" height="8" rx="1"/>
+      <rect x="824" y="136" width="4" height="8" rx="1"/>
+    </g>
+
+    <!-- Prompt Line 1 -->
+    <text x="42" y="88" class="mono" font-size="16" fill="#6ee7b7">hanemir42@dev:<tspan fill="#38bdf8">~</tspan><tspan fill="#94a3b8">$</tspan> <tspan fill="#e2e8f0">cat intro.txt</tspan></text>
+
+    <!-- Main Hero Name -->
+    <text x="430" y="148" text-anchor="middle" class="title" font-size="38" fill="url(#titleGrad)" filter="url(#textGlow)">KEMAL EMIRHAN AKKURT</text>
+
+    <!-- Subtitle -->
+    <text x="430" y="182" text-anchor="middle" class="mono" font-size="18" fill="#cbd5e1" letter-spacing="3">// YBS STUDENT &amp; DEV</text>
+
+    <!-- Prompt Line 2 + Pixel-Aligned Blinking Block Cursor -->
+    <text x="42" y="224" class="mono" font-size="16" textLength="156" lengthAdjust="spacing" fill="#6ee7b7">hanemir42@dev:<tspan fill="#38bdf8">~</tspan><tspan fill="#94a3b8">$</tspan></text>
+    <rect x="206" y="208" width="10" height="20" rx="1.5" fill="#e2e8f0" class="cursor"/>
+  </g>
+</svg>

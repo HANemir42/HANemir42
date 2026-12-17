@@ -1,0 +1,112 @@
+<svg width="424" height="266" viewBox="0 0 424 266" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .heading {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      fill: #e2e8f0;
+    }
+    .label {
+      font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, monospace;
+      font-size: 12px;
+      fill: #cbd5e1;
+      text-anchor: middle;
+    }
+  </style>
+
+  <!-- Outer Dark Container (Crisp in both GitHub Light & Dark Modes) -->
+  <rect x="1" y="1" width="422" height="264" rx="14" fill="#0d1117" stroke="#21262d" stroke-width="1.5"/>
+
+  <!-- Section Title -->
+  <text x="18" y="30" class="heading">Tech Stack</text>
+
+  <!-- ROW 1: Python, JS, Node, SQL -->
+  <!-- Card 1: Python -->
+  <g transform="translate(18, 44)">
+    <rect width="90" height="96" rx="10" fill="#131922" stroke="#2b3340" stroke-width="1.4"/>
+    <g transform="translate(25, 14)">
+      <path d="M19.8 2C11.5 2 12 5.6 12 5.6V9.3H20V10.5H8.8C8.8 10.5 3.5 9.9 3.5 18.2C3.5 26.5 8.1 26.2 8.1 26.2H11V22.3C11 22.3 10.8 17.7 15.5 17.7H23.2C23.2 17.7 27.6 17.8 27.6 13.4V6.3C27.6 6.3 28.3 2 19.8 2ZM15.5 4.5C16.3 4.5 17 5.2 17 6C17 6.8 16.3 7.5 15.5 7.5C14.7 7.5 14 6.8 14 6C14 5.2 14.7 4.5 15.5 4.5Z" fill="#3776AB"/>
+      <path d="M20.2 38C28.5 38 28 34.4 28 34.4V30.7H20V29.5H31.2C31.2 29.5 36.5 30.1 36.5 21.8C36.5 13.5 31.9 13.8 31.9 13.8H29V17.7C29 17.7 29.2 22.3 24.5 22.3H16.8C16.8 22.3 12.4 22.2 12.4 26.6V33.7C12.4 33.7 11.7 38 20.2 38ZM24.5 35.5C23.7 35.5 23 34.8 23 34C23 33.2 23.7 32.5 24.5 32.5C25.3 32.5 26 33.2 26 34C26 34.8 25.3 35.5 24.5 35.5Z" fill="#FFD43B"/>
+    </g>
+    <text x="45" y="79" class="label">Python</text>
+  </g>
+
+  <!-- Card 2: JS -->
+  <g transform="translate(117, 44)">
+    <rect width="90" height="96" rx="10" fill="#131922" stroke="#2b3340" stroke-width="1.4"/>
+    <rect x="27" y="16" width="36" height="36" rx="4" fill="#F7DF1E"/>
+    <text x="56" y="46" font-family="'Segoe UI', Arial, sans-serif" font-weight="800" font-size="18" fill="#0d1117" text-anchor="end">JS</text>
+    <text x="45" y="79" class="label">JS</text>
+  </g>
+
+  <!-- Card 3: Node -->
+  <g transform="translate(216, 44)">
+    <rect width="90" height="96" rx="10" fill="#131922" stroke="#2b3340" stroke-width="1.4"/>
+    <polygon points="45,14 62,24 62,44 45,54 28,44 28,24" fill="#539E43"/>
+    <polygon points="45,19 57,26 57,42 45,49 33,42 33,26" fill="#68B857" fill-opacity="0.35"/>
+    <text x="45" y="39" font-family="'Segoe UI', Arial, sans-serif" font-weight="800" font-size="11" fill="#0a0e14" text-anchor="middle">JS</text>
+    <text x="45" y="79" class="label">Node</text>
+  </g>
+
+  <!-- Card 4: SQL -->
+  <g transform="translate(315, 44)">
+    <rect width="90" height="96" rx="10" fill="#131922" stroke="#2b3340" stroke-width="1.4"/>
+    <g transform="translate(27, 15)">
+      <ellipse cx="18" cy="7" rx="15" ry="6" fill="#38bdf8"/>
+      <path d="M3 12C3 15.3 9.7 18 18 18C26.3 18 33 15.3 33 12V19C33 22.3 26.3 25 18 25C9.7 25 3 22.3 3 19V12Z" fill="#0ea5e9"/>
+      <path d="M3 22C3 25.3 9.7 28 18 28C26.3 28 33 25.3 33 22V29C33 32.3 26.3 35 18 35C9.7 35 3 32.3 3 29V22Z" fill="#0284c7"/>
+    </g>
+    <text x="45" y="79" class="label">SQL</text>
+  </g>
+
+  <!-- ROW 2: Linux, Git, CyberSec -->
+  <!-- Card 5: Linux -->
+  <g transform="translate(18, 150)">
+    <rect width="90" height="96" rx="10" fill="#131922" stroke="#2b3340" stroke-width="1.4"/>
+    <g transform="translate(27, 13)">
+      <ellipse cx="18" cy="21" rx="12" ry="15" fill="#1e293b" stroke="#94a3b8" stroke-width="1.4"/>
+      <ellipse cx="18" cy="24" rx="7.5" ry="10.5" fill="#f8fafc"/>
+      <circle cx="14.5" cy="12" r="2.2" fill="#f8fafc"/>
+      <circle cx="21.5" cy="12" r="2.2" fill="#f8fafc"/>
+      <circle cx="15" cy="12" r="1" fill="#0f172a"/>
+      <circle cx="21" cy="12" r="1" fill="#0f172a"/>
+      <path d="M14.5 16 Q18 19.5 21.5 16 Q18 14.5 14.5 16 Z" fill="#f59e0b"/>
+      <ellipse cx="11.5" cy="35" rx="4.5" ry="2.4" fill="#f59e0b"/>
+      <ellipse cx="24.5" cy="35" rx="4.5" ry="2.4" fill="#f59e0b"/>
+    </g>
+    <text x="45" y="79" class="label">Linux</text>
+  </g>
+
+  <!-- Card 6: Git -->
+  <g transform="translate(117, 150)">
+    <rect width="90" height="96" rx="10" fill="#131922" stroke="#2b3340" stroke-width="1.4"/>
+    <g transform="translate(45, 34)">
+      <rect x="-15" y="-15" width="30" height="30" rx="5" transform="rotate(45)" fill="#F05032"/>
+      <line x1="-2" y1="-11" x2="-2" y2="9" stroke="#ffffff" stroke-width="2.4"/>
+      <line x1="-2" y1="-5" x2="7" y2="4" stroke="#ffffff" stroke-width="2.4"/>
+      <circle cx="-2" cy="-5" r="3.2" fill="#ffffff"/>
+      <circle cx="-2" cy="9" r="3.2" fill="#ffffff"/>
+      <circle cx="7" cy="4" r="3.2" fill="#ffffff"/>
+    </g>
+    <text x="45" y="79" class="label">Git</text>
+  </g>
+
+  <!-- Card 7: CyberSec -->
+  <g transform="translate(216, 150)">
+    <rect width="90" height="96" rx="10" fill="#131922" stroke="#2b3340" stroke-width="1.4"/>
+    <g transform="translate(27, 14)">
+      <path d="M18 2 L32 8 V19 C32 28 26 35 18 38 C10 35 4 28 4 19 V8 L18 2 Z" fill="#1e1b4b" stroke="url(#shieldGrad)" stroke-width="2.4"/>
+      <path d="M18 7 V33 C23 30.5 27 25.5 27 19 V10.8 L18 7 Z" fill="#a855f7" fill-opacity="0.28"/>
+      <rect x="14" y="18" width="8" height="7" rx="1.5" fill="#38bdf8"/>
+      <path d="M15.5 18 V15.5 C15.5 14 16.6 13 18 13 C19.4 13 20.5 14 20.5 15.5 V18" stroke="#38bdf8" stroke-width="1.8" fill="none"/>
+    </g>
+    <text x="45" y="79" class="label">CyberSec</text>
+  </g>
+</svg>

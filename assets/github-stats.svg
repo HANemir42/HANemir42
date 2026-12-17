@@ -1,0 +1,77 @@
+<svg width="424" height="266" viewBox="0 0 424 266" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="greenGlow" x="0" y="28" width="424" height="238" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .heading {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      fill: #e2e8f0;
+    }
+    .mono {
+      font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace;
+    }
+    .dashSpin {
+      animation: dashMove 18s linear infinite;
+    }
+    @keyframes dashMove {
+      to { stroke-dashoffset: -100; }
+    }
+  </style>
+
+  <!-- Outer Dark Container (Crisp in both GitHub Light & Dark Modes) -->
+  <rect x="1" y="1" width="422" height="264" rx="14" fill="#0d1117" stroke="#21262d" stroke-width="1.5"/>
+
+  <!-- Section Title -->
+  <text x="18" y="30" class="heading">Stats Card</text>
+
+  <!-- Glowing Green Terminal Stats Card -->
+  <rect x="18" y="44" width="388" height="202" rx="12" fill="#090d12" stroke="#4ade80" stroke-width="1.8" filter="url(#greenGlow)"/>
+
+  <!-- Card Header -->
+  <text x="36" y="72" class="mono" font-size="16" font-weight="700" fill="#4ade80" filter="url(#softGlow)">GitHub Stats</text>
+
+  <!-- Dashed Octocat Outline (Left Side) -->
+  <g transform="translate(38, 90)" stroke="#4ade80" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#softGlow)">
+    <circle cx="56" cy="56" r="50" stroke-dasharray="10 7" stroke-opacity="0.8" class="dashSpin"/>
+    <path d="M56 17 C34.5 17 17 34.5 17 56 C17 73.2 28.1 87.8 43.5 92.9 C45.5 93.3 46.2 92.1 46.2 91 C46.2 90 46.2 86.8 46.2 83.3 C35.5 85.6 33.2 78.6 33.2 78.6 C31.4 74.1 28.9 72.9 28.9 72.9 C25.4 70.6 29.2 70.6 29.2 70.6 C33.1 70.9 35.1 74.6 35.1 74.6 C38.5 80.5 44.2 78.8 46.4 77.8 C46.8 75.3 47.8 73.6 48.9 72.6 C40.3 71.6 31.3 68.3 31.3 53.4 C31.3 49.1 32.8 45.6 35.3 42.9 C34.9 41.9 33.5 37.9 35.7 32.5 C35.7 32.5 39 31.4 46.4 36.5 C49.5 35.6 52.8 35.2 56.2 35.2 C59.5 35.2 62.8 35.6 65.9 36.5 C73.3 31.4 76.6 32.5 76.6 32.5 C78.8 37.9 77.4 41.9 77 42.9 C79.5 45.6 81 49.1 81 53.4 C81 68.3 72 71.6 63.4 72.6 C64.8 73.8 66 76.1 66 79.7 C66 84.9 66 89.1 66 91 C66 92.1 66.8 93.3 68.8 92.9 C84.2 87.8 95.3 73.2 95.3 56 C95.3 34.5 77.8 17 56 17 Z" stroke-dasharray="6 4"/>
+  </g>
+
+  <!-- Right Side Stats Breakdown -->
+  <g transform="translate(186, 108)" class="mono" font-size="14">
+    <text x="0" y="0" fill="#cbd5e1">Python:</text>
+    <text x="196" y="0" fill="#38bdf8" text-anchor="end">45%</text>
+    <rect x="0" y="7" width="196" height="4" rx="2" fill="#1e293b"/>
+    <rect x="0" y="7" width="88" height="4" rx="2" fill="#38bdf8"/>
+
+    <text x="0" y="32" fill="#cbd5e1">JS / Node:</text>
+    <text x="196" y="32" fill="#4ade80" text-anchor="end">30%</text>
+    <rect x="0" y="39" width="196" height="4" rx="2" fill="#1e293b"/>
+    <rect x="0" y="39" width="59" height="4" rx="2" fill="#4ade80"/>
+
+    <text x="0" y="64" fill="#cbd5e1">SQL:</text>
+    <text x="196" y="64" fill="#facc15" text-anchor="end">15%</text>
+    <rect x="0" y="71" width="196" height="4" rx="2" fill="#1e293b"/>
+    <rect x="0" y="71" width="30" height="4" rx="2" fill="#facc15"/>
+
+    <text x="0" y="96" fill="#cbd5e1">Bash / Sec:</text>
+    <text x="196" y="96" fill="#c084fc" text-anchor="end">10%</text>
+    <rect x="0" y="103" width="196" height="4" rx="2" fill="#1e293b"/>
+    <rect x="0" y="103" width="20" height="4" rx="2" fill="#c084fc"/>
+  </g>
+</svg>
